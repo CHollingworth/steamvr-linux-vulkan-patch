@@ -89,7 +89,3 @@ If you have any issues with the fix or have it working on a different setup, ple
 Please check the output for usernames, serial numbers and personal paths before posting it. Don't use unverified room boundaries for physical safety.
 
 Related SteamVR issue: [#924](https://github.com/ValveSoftware/SteamVR-for-Linux/issues/924). This is a separate implementation from the community patch discussed there.
-
-## Licence
-
-MIT proposed (see `LICENSE.proposed`); pending confirmation before distribution. No Valve binaries are included. This isn't an official Valve fix.
