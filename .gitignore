@@ -1,0 +1,12 @@
+*.so
+smoke
+*.log
+*.bak
+*.original
+core
+core.*
+*.roomfix-original
+*.roomfix-installed
+*.tar.gz
+*.zip
+__pycache__/

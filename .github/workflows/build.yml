@@ -1,0 +1,13 @@
+name: Build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libvulkan-dev build-essential
+      - run: make all smoke CFLAGS='-O2 -Wall -Wextra -Werror'
+      - run: for s in scripts/*.sh; do bash -n "$s"; done
+      - run: make test-scripts
